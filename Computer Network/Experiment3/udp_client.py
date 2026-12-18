@@ -5,7 +5,7 @@ import socket
 client_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 
 # Server IP address and port
-server_address = ("127.0.0.1", 3000)
+server_address = ("127.0.0.1", 3344)
 
 # Get message from user
 message = input("Enter message to server: ")
